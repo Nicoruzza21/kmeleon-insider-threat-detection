@@ -1,22 +1,27 @@
-# kmeleon-insider-threat-detection
-Lightweight rule-based insider threat detection and compliance monitoring system with real-time alerting and dashboards
-# Kmeleon – Insider Threat Detection System
+# Kmeleon: Insider Threat Detection (Concept)
 
-This project is a lightweight, rule-based system designed to detect insider threats and monitor compliance in real time.
+**Status: design / concept stage. No implementation code has been published in this repository yet.**
 
-## Key Features
-- User activity monitoring
-- Rule-based anomaly detection
-- Real-time alerting logic
-- Simple dashboard concept
+Kmeleon is a planned lightweight, rule-based system for detecting insider-threat indicators and supporting compliance monitoring in small and medium-sized organizations, without heavy AI models or complex infrastructure.
 
-## Approach
-The system avoids heavy AI models and focuses on performance, simplicity, and scalability for SMEs.
+## Planned scope
 
-## Use Case
-Designed for small and medium organizations needing basic security visibility without complex infrastructure.
+User activity monitoring (for example logins, file access and privilege changes)
 
-## Future Improvements
-- Integration with SIEM tools
-- Machine learning-based anomaly detection
-- Enhanced visualization dashboards
+Rule-based anomaly detection with clear, auditable rules
+
+Alerting when rules are triggered
+
+A simple dashboard for reviewing alerts
+
+## Why rule-based
+
+For smaller organizations, transparent rules are easier to explain, tune and audit than opaque models, and they run on modest hardware.
+
+## Possible future work
+
+SIEM integration, ML-based anomaly scoring, richer visualization.
+
+## Author
+
+Nicholas Ruzza Ruiz (M.S. Cybersecurity & Analytics, St. Thomas University)
